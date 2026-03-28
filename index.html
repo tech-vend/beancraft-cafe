@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeanCraft Café – Crafting Moments, One Sip at a Time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">BeanCraft <span class="accent">Café</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">BeanCraft <span class="accent">Café</span></h1>
+            <p class="hero-tagline">Crafting Moments, One Sip at a Time</p>
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=800&fit=crop" alt="Cozy Café Interior">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">A Warm Embrace in Every Cup</h2>
+                    <p>Nestled in the heart of the city, BeanCraft Café is more than just a coffee shop—it's a sanctuary where time slows down and every sip tells a story.</p>
+                    <p>Founded with a passion for exceptional coffee and genuine hospitality, we source the finest beans from sustainable farms around the world. Our master roasters craft each blend with precision, ensuring that every cup delivers the perfect balance of flavor, aroma, and warmth.</p>
+                    <p>But it's not just about the coffee. Our artisan pastries, handcrafted waffles, and decadent desserts are made fresh daily with love and the finest ingredients.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Signature Recipes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <span class="section-subtitle">Our Menu</span>
+            <h2 class="section-title">Savor the Excellence</h2>
+            
+            <!-- Menu Categories -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="coffee">
+                    <i class="fas fa-mug-hot"></i>
+                    Coffee
+                </button>
+                <button class="menu-tab" data-category="waffles">
+                    <i class="fas fa-wheat-awn"></i>
+                    Waffles
+                </button>
+                <button class="menu-tab" data-category="desserts">
+                    <i class="fas fa-cookie-bite"></i>
+                    Desserts
+                </button>
+                <button class="menu-tab" data-category="beverages">
+                    <i class="fas fa-glass-water"></i>
+                    Beverages
+                </button>
+            </div>
+
+            <!-- Coffee Menu -->
+            <div class="menu-category active" id="coffee">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" alt="Espresso">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Espresso</h3>
+                            <p>Rich, bold, and perfectly extracted</p>
+                            <span class="price">$4.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&h=300&fit=crop" alt="Cappuccino">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Velvet Cappuccino</h3>
+                            <p>Espresso with creamy steamed milk foam</p>
+                            <span class="price">$5.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&h=300&fit=crop" alt="Latte">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Honey Lavender Latte</h3>
+                            <p>Sweet honey with aromatic lavender</p>
+                            <span class="price">$6.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&h=300&fit=crop" alt="Mocha">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chocolate Mocha</h3>
+                            <p>Espresso, chocolate, and steamed milk</p>
+                            <span class="price">$5.75</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Cold Brew">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Signature Cold Brew</h3>
+                            <p>Smooth, slow-steeped for 20 hours</p>
+                            <span class="price">$5.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Americano">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Americano</h3>
+                            <p>Espresso with hot water, smooth finish</p>
+                            <span class="price">$4.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Waffles Menu -->
+            <div class="menu-category" id="waffles">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400&h=300&fit=crop" alt="Classic Waffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Belgian Classic</h3>
+                            <p>Crispy golden waffle with maple syrup</p>
+                            <span class="price">$8.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400&h=300&fit=crop" alt="Berry Waffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Berry Bliss Waffle</h3>
+                            <p>Fresh berries, cream, and berry compote</p>
+                            <span class="price">$10.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&h=300&fit=crop" alt="Chocolate Waffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Chocolate Dream</h3>
+                            <p>Chocolate waffle with melted chocolate</p>
+                            <span class="price">$9.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=400&h=300&fit=crop" alt="Banana Waffle">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Caramel Banana</h3>
+                            <p>Caramelized bananas, caramel drizzle, nuts</p>
+                            <span class="price">$9.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts Menu -->
+            <div class="menu-category" id="desserts">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop" alt="Tiramisu">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Classic Tiramisu</h3>
+                            <p>Espresso-soaked ladyfingers with mascarpone</p>
+                            <span class="price">$7.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Chocolate Cake">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Molten Chocolate Cake</h3>
+                            <p>Warm chocolate cake with gooey center</p>
+                            <span class="price">$8.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop" alt="Cheesecake">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>New York Cheesecake</h3>
+                            <p>Creamy cheesecake with berry sauce</p>
+                            <span class="price">$7.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=300&fit=crop" alt="Macarons">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Assorted Macarons</h3>
+                            <p>Box of 6 French macarons</p>
+                            <span class="price">$9.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages Menu -->
+            <div class="menu-category" id="beverages">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop" alt="Matcha">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Premium Matcha Latte</h3>
+                            <p>Ceremonial grade matcha with steamed milk</p>
+                            <span class="price">$6.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&h=300&fit=crop" alt="Chai">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Masala Chai</h3>
+                            <p>Traditional spiced Indian tea</p>
+                            <span class="price">$5.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop" alt="Hot Chocolate">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Signature Hot Chocolate</h3>
+                            <p>Rich Belgian chocolate with whipped cream</p>
+                            <span class="price">$5.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop" alt="Smoothie">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3>Berry Blast Smoothie</h3>
+                            <p>Mixed berries, yogurt, and honey</p>
+                            <span class="price">$6.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <span class="section-subtitle">The Experience</span>
+            <h2 class="section-title">Where Luxury Meets Comfort</h2>
+            <p class="experience-intro">Step into a world where every detail is crafted to perfection, creating an atmosphere of warmth and sophistication.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-1">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600&h=400&fit=crop" alt="Café Interior">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Interior</h3>
+                        <p>Warm tones and comfortable seating</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-2">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&h=400&fit=crop" alt="Barista at Work">
+                    <div class="gallery-overlay">
+                        <h3>Master Baristas</h3>
+                        <p>Crafting perfection in every cup</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-3">
+                    <img src="https://images.unsplash.com/photo-1507133750069-bef72f3707a9?w=600&h=400&fit=crop" alt="Outdoor Seating">
+                    <div class="gallery-overlay">
+                        <h3>Al Fresco Dining</h3>
+                        <p>Enjoy nature's embrace</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-4">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop" alt="Coffee Art">
+                    <div class="gallery-overlay">
+                        <h3>Latte Art</h3>
+                        <p>Beauty in every pour</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-5">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&h=400&fit=crop" alt="Cozy Corner">
+                    <div class="gallery-overlay">
+                        <h3>Cozy Corners</h3>
+                        <p>Your perfect hideaway</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-6">
+                    <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=600&h=400&fit=crop" alt="Fresh Pastries">
+                    <div class="gallery-overlay">
+                        <h3>Fresh Pastries</h3>
+                        <p>Baked with love daily</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Highlights Section -->
+    <section class="specials">
+        <div class="container">
+            <span class="section-subtitle">Chef's Selection</span>
+            <h2 class="section-title">Special Highlights</h2>
+            
+            <div class="specials-grid">
+                <div class="special-card chefs-special">
+                    <div class="special-badge">Chef's Special</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1574085733277-851d9d856a3a?w=500&h=350&fit=crop" alt="Truffle Waffle">
+                    </div>
+                    <div class="special-content">
+                        <h3>Truffle Mushroom Waffle</h3>
+                        <p>A savory masterpiece with truffle-infused mushrooms, gruyère cheese, and fresh herbs on a crispy Belgian waffle.</p>
+                        <span class="price">$14.00</span>
+                    </div>
+                </div>
+                <div class="special-card customer-favorite">
+                    <div class="special-badge">Customer Favorite</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=350&fit=crop" alt="Cold Brew Flight">
+                    </div>
+                    <div class="special-content">
+                        <h3>Cold Brew Flight</h3>
+                        <p>Experience our signature cold brew in three unique variations: classic, vanilla, and chocolate.</p>
+                        <span class="price">$12.00</span>
+                    </div>
+                </div>
+                <div class="special-card seasonal">
+                    <div class="special-badge">Seasonal</div>
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&h=350&fit=crop" alt="Pumpkin Spice">
+                    </div>
+                    <div class="special-content">
+                        <h3>Pumpkin Spice Delight</h3>
+                        <p>Our seasonal favorite featuring pumpkin spice latte with homemade pumpkin spice cookie.</p>
+                        <span class="price">$8.50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <span class="section-subtitle">Reviews</span>
+            <h2 class="section-title">What Our Guests Say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Sarah M.">
+                        <div class="testimonial-info">
+                            <h4>Sarah Mitchell</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"BeanCraft has become my morning sanctuary. The attention to detail in every cup is remarkable. The honey lavender latte is absolutely divine!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="James L.">
+                        <div class="testimonial-info">
+                            <h4>James Liu</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"The ambiance here is unmatched. Perfect for work or relaxation. Their Belgian waffles are the best I've had outside of Brussels!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Emma R.">
+                        <div class="testimonial-info">
+                            <h4>Emma Rodriguez</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"I've been coming here for years and the quality has never dropped. The staff feels like family now. Highly recommend the tiramisu!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Michael T.">
+                        <div class="testimonial-info">
+                            <h4>Michael Thompson</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"As a coffee enthusiast, I'm picky about my brews. BeanCraft consistently delivers exceptional coffee. The cold brew flight is a must-try!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <span class="section-subtitle">Get in Touch</span>
+            <h2 class="section-title">Visit Us Today</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Coffee Lane, Artisan District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@beancraftcafe.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 7:00 AM - 9:00 PM<br>Sat-Sun: 8:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.98513038459391!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1633023222534!5m2!1sen!2sus" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>BeanCraft <span class="accent">Café</span></h3>
+                    <p>Crafting Moments, One Sip at a Time</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BeanCraft Café. All rights reserved.</p>
+                <p class="demo-branding">Demo Website by TechVend</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
